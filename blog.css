@@ -1,0 +1,109 @@
+/* Blog page styles */
+.page-hero {
+  position: relative;
+  background: var(--dark);
+  padding: 140px 0 80px;
+  overflow: hidden;
+}
+.page-hero-container { position: relative; z-index: 1; }
+
+.active-link { color: var(--orange) !important; }
+
+.blog-filter-bar {
+  background: var(--dark2);
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  padding: 16px 0;
+  position: sticky;
+  top: 70px;
+  z-index: 100;
+}
+.filter-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pill {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: .8rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 100px;
+  padding: 7px 18px;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+.pill:hover, .pill.active {
+  color: var(--white);
+  background: var(--orange);
+  border-color: var(--orange);
+}
+
+.blog-page-section {
+  background: var(--dark);
+  padding: 60px 0 100px;
+}
+.blog-page-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+.blog-full-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  transition: all .3s ease;
+}
+.blog-full-card:hover {
+  border-color: rgba(232,114,42,0.3);
+  background: rgba(255,255,255,0.05);
+}
+.blog-full-card.featured-post {
+  grid-column: 1 / -1;
+  border-color: rgba(232,114,42,0.25);
+  background: rgba(232,114,42,0.05);
+}
+.blog-full-cat {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: .75rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 12px;
+}
+.blog-full-card h2 {
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.3rem, 2.5vw, 1.75rem);
+  color: var(--white);
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+.blog-full-meta {
+  display: flex;
+  gap: 20px;
+  font-size: .8rem;
+  color: var(--muted);
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.blog-full-body { color: rgba(255,255,255,0.75); font-size: .95rem; line-height: 1.8; }
+.blog-full-body p { margin-bottom: 16px; }
+.blog-full-body h4 {
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--white);
+  margin: 24px 0 10px;
+}
+.blog-cta-inline { margin-top: 28px; }
+
+@media (max-width: 768px) {
+  .blog-page-grid { grid-template-columns: 1fr; }
+  .blog-full-card.featured-post { grid-column: auto; }
+}
